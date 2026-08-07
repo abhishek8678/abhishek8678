@@ -1,5 +1,5 @@
 # 💫 About Me:
-💫 Hi, I'm Abhishek 👋<br>🎓 BTech IT Graduate | Final Year<br>💻 Interested in AI, Full-Stack Development, and Cloud Computing<br>
+💫 Hi, I'm Abhishek 👋<br>🎓 BTech IT Graduate |<br>💻 Interested in AI, Full-Stack Development, and Cloud Computing<br>
 
 
 ## 🌐 Socials:
